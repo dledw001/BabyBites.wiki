@@ -12,15 +12,15 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 
 
-How to create an account. Dominique.
-How to login. Asia
-How to log out. Asia
-How to create a baby profile. Diogo
-How to track a food item (use a food that already exists in catalog). Marty
-How to add a new food item (for regular user). Cam
-How to add a new food idem (for admin user HINT: USDA Database). Cam
-How to view daily report (select baby profile and date). Dan
-How to access expert resources. Dominique.
-How to change your password (Dan will do this). Dan.
+How to create an account. Dominique.  
+How to login. Asia  
+How to log out. Asia  
+How to create a baby profile. Diogo  
+How to track a food item (use a food that already exists in catalog). Marty  
+How to add a new food item (for regular user). Cam  
+How to add a new food idem (for admin user HINT: USDA Database). Cam  
+How to view daily report (select baby profile and date). Dan  
+How to access expert resources. Dominique.  
+How to change your password (Dan will do this). Dan.  
 
 
