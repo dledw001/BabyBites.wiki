@@ -1,0 +1,3 @@
+Glossary & Definitions page
+
+This is an updated version of the list of terms your team has maintained through CS 410 and CS 411W.
