@@ -6,7 +6,11 @@ Your team has a fair amount of latitude in how the pages or organized or divided
 
 For Lab 3… these sections and pages need to be identified. The content itself will be added as parts of your team’s Prototype are finalized.
 
-# TEST MARKDOWN
+    Example 1: Sample Author Block Markdown
+
+    **Authors:** Thomas J. Kennedy, Janet Brunelle
+
+
 
 How to create an account. Dominique.
 How to login. Asia
