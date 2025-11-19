@@ -44,7 +44,7 @@ How to create a baby profile. Diogo
 ### How to track a food item (use a food that already exists in catalog).
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.  
-Note: If the food item does not exist as an available option, follow the steps [here](#placeholder), to add an
+Note: If the food item does not exist as an available option, follow the steps [here](#How-to-add-a-new-food-item-for-regular-user-Cam), to add an
          item.
 3. Enter the approximate portion size and select the respective unit of measure.
 4. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
@@ -58,10 +58,10 @@ To ensure up to date information, please seek out government (e.g., federal, sta
 for up to date recalls and alerts.  
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
-How to add a new food item (for regular user). Cam  
-How to add a new food idem (for admin user HINT: USDA Database). Cam  
-How to view daily report (select baby profile and date). Dan  
-How to access expert resources. Dominique.  
-How to change your password (Dan will do this). Dan.  
+### How to add a new food item (for regular user). Cam  
+### How to add a new food idem (for admin user HINT: USDA Database). Cam  
+### How to view daily report (select baby profile and date). Dan  
+### How to access expert resources. Dominique.  
+### How to change your password (Dan will do this). Dan.  
 
 
