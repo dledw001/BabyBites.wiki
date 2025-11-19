@@ -10,24 +10,26 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
     **Authors:** Thomas J. Kennedy, Janet Brunelle
 
-
-
+(note) for anyone curious, you can link to other section on the same page like this:
+```
+[descriptive text](#header)
+```
 How to create an account. Dominique.  
 How to login. Asia  
 How to log out. Asia  
-How to create a baby profile. Diogo  
+How to create a baby profile. Diogo 
 
 **Author:** Martin Salisbury
 ### How to track a food item (use a food that already exists in catalog).
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.
-3. If the food item does not exist as an available option, follow the steps [here ](#placeholder), to add an item.
+3. If the food item does not exist as an available option, follow the steps [here](#placeholder), to add an item.
 4. Enter the approximate portion size and select the respective unit of measure.
 5. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
 6. To save the entry, click "Save Entry".
 
 #### Additional Notes:
-1. Should an allergy exist, a notifiction will appear in red above the food dropdown. Please note, that while updates
+1. Should an allergy exist, a notification will appear in red above the food dropdown. Please note, that while updates
 are made, the list of allergies in the database can not account for all cases in the past, present, or future.
 To ensure up to date information, please seek out government (e.g., federal, state, local) resources and any news outlets
 for up to date recalls and alerts.
