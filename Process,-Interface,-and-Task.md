@@ -18,8 +18,8 @@ How to create an account. Dominique.
 
 
 
-**Author:** Asia Acosta
 ### How to login. 
+**Author:** Asia Acosta
 1. Navigate and open the BabyBites application.
 2. If you already have an account, continue to the next step. If you do not already have an account, firstly, create an account. Once your account is created, resume following these steps. 
 3. Enter your username.
@@ -30,8 +30,8 @@ How to create an account. Dominique.
 ![tracker](https://github.com/dledw001/BabyBites/blob/main/wiki/babybites_dash.png)
 
 
-**Author:** Asia Acosta
 ### How to log out.
+**Author:** Asia Acosta
 1.  
 
 
