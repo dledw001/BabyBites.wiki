@@ -17,11 +17,20 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 How to create an account. Dominique.  
 
 
-**Author:** Asia Acosta
-### How to login. 
 
 **Author:** Asia Acosta
-### How to log out. 
+### How to login. 
+1. Navigate and open the BabyBites application.
+2. If you already have an account, continue to the next step. If you do not already have an account, firstly, create an account. Once your account is created, resume following these steps. 
+3. Enter your username.
+4. Enter your password. 
+5. Click the "Login" button. 
+6. You should now be logged into your account and be able to access your baby profile, food tracker, daily reports, and expert resources all from the BabyBites dashboard. 
+
+**Author:** Asia Acosta
+### How to log out.
+1.  
+
 
 
 How to create a baby profile. Diogo 
