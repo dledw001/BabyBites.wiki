@@ -35,6 +35,7 @@ Note: If the food item does not exist as an available option, follow the steps [
 are made, the list of allergies in the database can not account for all cases in the past, present, or future.
 To ensure up to date information, please seek out government (e.g., federal, state, local) resources and any news outlets
 for up to date recalls and alerts.
+![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
 How to add a new food item (for regular user). Cam  
 How to add a new food idem (for admin user HINT: USDA Database). Cam  
