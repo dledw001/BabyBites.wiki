@@ -25,9 +25,9 @@ How to create an account. Dominique.
 3. Enter your username.
 4. Enter your password. 
 5. Click the "Log In" button. 
-![tracker](https://github.com/dledw001/BabyBites/blob/main/wiki/login_wiki1.png)
+![login](https://github.com/dledw001/BabyBites/blob/main/wiki/login_wiki1.png)
 6. You should now be logged into your account and be able to access your baby profile, food tracker, daily reports, and expert resources all from the BabyBites dashboard. 
-![tracker](https://github.com/dledw001/BabyBites/blob/main/wiki/babybites_dash.png)
+![dashboard](https://github.com/dledw001/BabyBites/blob/main/wiki/babybites_dash.png)
 
 
 ### How to log out.
