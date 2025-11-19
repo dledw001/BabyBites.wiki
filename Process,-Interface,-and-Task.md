@@ -31,8 +31,10 @@ How to create an account. Dominique.
 
 
 ### How to log out.
-**Author:** Asia Acosta
-1.  
+**Author:** Asia Acosta. 
+1. Navigate to the BabyBites dashboard page. 
+2. Towards the bottom of the screen, click the "Log Out" button.
+3. You should now be successfully logged out of your account and be taken back to the BabyBites start page where you can either exit the application or re-login. 
 
 
 
