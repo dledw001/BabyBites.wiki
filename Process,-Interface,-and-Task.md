@@ -15,8 +15,15 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 [descriptive text](#header)
 ```
 How to create an account. Dominique.  
-How to login. Asia  
-How to log out. Asia  
+
+
+**Author:** Asia Acosta
+### How to login. 
+
+**Author:** Asia Acosta
+### How to log out. 
+
+
 How to create a baby profile. Diogo 
 
 **Author:** Martin Salisbury
