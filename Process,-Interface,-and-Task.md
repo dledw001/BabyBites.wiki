@@ -34,7 +34,7 @@ Note: If the food item does not exist as an available option, follow the steps [
 1. Should an allergy exist, a notification will appear in red above the food dropdown. Please note, that while updates
 are made, the list of allergies in the database can not account for all cases in the past, present, or future.
 To ensure up to date information, please seek out government (e.g., federal, state, local) resources and any news outlets
-for up to date recalls and alerts.
+for up to date recalls and alerts.  
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
 How to add a new food item (for regular user). Cam  
