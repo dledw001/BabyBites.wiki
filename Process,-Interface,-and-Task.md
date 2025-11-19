@@ -22,11 +22,12 @@ How to create a baby profile. Diogo
 **Author:** Martin Salisbury
 ### How to track a food item (use a food that already exists in catalog).
 1. Verify a baby profile is selected.
-2. Select the desired food from the dropdown for the current entry.
-3. If the food item does not exist as an available option, follow the steps [here](#placeholder), to add an item.
-4. Enter the approximate portion size and select the respective unit of measure.
-5. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
-6. To save the entry, click "Save Entry".
+2. Select the desired food from the dropdown for the current entry.  
+Note: If the food item does not exist as an available option, follow the steps [here](#placeholder), to add an
+         item.
+3. Enter the approximate portion size and select the respective unit of measure.
+4. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
+5. To save the entry, click "Save Entry".
 
 #### Additional Notes:
 1. Should an allergy exist, a notification will appear in red above the food dropdown. Please note, that while updates
