@@ -14,9 +14,8 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 ```
 [descriptive text](#header)
 ```
-How to create an account. Dominique.  
 
-
+### How to create an account. Dominique.  
 
 ### How to login. 
 **Author:** Asia Acosta
@@ -38,7 +37,7 @@ How to create an account. Dominique.
 
 
 
-How to create a baby profile. Diogo 
+### How to create a baby profile. Diogo 
 
 **Author:** Martin Salisbury
 ### How to track a food item (use a food that already exists in catalog).
