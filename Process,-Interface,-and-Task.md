@@ -63,11 +63,11 @@ for up to date recalls and alerts.
 Cam  
 ### How to add a new food idem (for admin user HINT: USDA Database).  
 Cam  
-### How to view daily report (select baby profile and date).  
-Dan  
+### How to view daily report. 
+**Author:** Dan Ledwith
 ### How to access expert resources.  
 Dominique.  
-### How to change your password (Dan will do this).  
-Dan.  
+### How to change your password. 
+**Author:** Dan Ledwith
 
 
