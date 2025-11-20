@@ -97,6 +97,23 @@ for up to date recalls and alerts.
 ### How to add a new food idem (for admin users HINT: USDA Database).  
 **Author:** Cam  
 
+1. Log into a administrative account on the babybites application.
+
+2. Type the url www.babybites followed by “/food_list” 
+
+3.Go to usda search bar type the food you want to add
+
+4. Select correct item from the search results.
+
+5.Review the auto-filled information pulled from the usda database 
+
+6.Choose the correct food category for the item 
+
+7. Click “ Add USDA Food” to store the item in the shared catalog 
+
+7. The food will now be available for all users in the baby bites catalog 
+
+
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
 1. Click on "Daily Reports" button from dashboard page or navigation bar.  
