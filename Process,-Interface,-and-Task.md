@@ -71,6 +71,29 @@ for up to date recalls and alerts.
 
 ### How to add a new food item (for regular users).  
 **Author:** Cam  
+
+1. Navigate to and open BabyBites application 
+
+2. Ensure you are logged in to your account if not create an account. After, create then select a baby profile
+
+3.From dashboard navigation click on food tracker
+
+4.Click catalog from food tracker then add a new food item from database or add a custom food item of your choice.
+
+5.Enter food name if using custom food
+
+6. Optionally enter nutrition information as well.
+
+7.select an appropriate food category from the food categories(e.g., Protein, Vegetables etc.)
+
+8.click create food
+
+9. New item will appear in the food trackers drop down list when adding new entries 
+
+10. You’ve added new food items from catalog to food tracker and the food will be added to your daily report.
+
+
+ 
 ### How to add a new food idem (for admin users HINT: USDA Database).  
 **Author:** Cam  
 
