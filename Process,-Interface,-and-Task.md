@@ -15,7 +15,16 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 [descriptive text](#header)
 ```
 
-### How to create an account. Dominique.  
+### How to create an account. 
+**Author:** Dominique Willis
+1. Navigate and open the BabyBites application.
+2. Click the "Create an Account" button on the login page.
+3. Enter your username.
+4. Enter your email.
+5. Create a password.
+6. Confirm your password by reentering it.
+7. Read and agree to the Privacy Policy.
+8. Click on "Create Account".
 
 ### How to login. 
 **Author:** Asia Acosta
