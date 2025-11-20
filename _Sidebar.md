@@ -1,5 +1,3 @@
-## Documentation
-
 - [[Home]]
 - [[References]]
 - [[Glossary & Definitions]]
