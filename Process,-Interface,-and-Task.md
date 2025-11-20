@@ -91,10 +91,12 @@ for up to date recalls and alerts.
 
 8.click create food
 
+[images to come] 
+
 9. New item will appear in the food trackers drop down list when adding new entries 
 
 10. You’ve added new food items from catalog to food tracker and the food will be added to your daily report.
-
+[images to come] 
 
  
 ### How to add a new food idem (for admin users HINT: USDA Database).  
