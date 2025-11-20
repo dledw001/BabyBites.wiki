@@ -99,7 +99,10 @@ for up to date recalls and alerts.
 
 1. Log into a administrative account on the babybites application.
 
-2. Type the url www.babybites followed by “/food_list” 
+2. click Admin DB under the resources tab on the navigation bar
+
+<img width="1440" height="900" alt="Screenshot 2025-11-20 at 2 26 47 AM" src="https://github.com/user-attachments/assets/b813506e-8aed-42bd-855e-3eb4e353be61" />
+
 
 3.Go to usda search bar type the food you want to add
 
@@ -111,7 +114,12 @@ for up to date recalls and alerts.
 
 7. Click “ Add USDA Food” to store the item in the shared catalog 
 
-7. The food will now be available for all users in the baby bites catalog 
+<img width="1433" height="703" alt="Screenshot 2025-11-20 at 2 29 27 AM" src="https://github.com/user-attachments/assets/b6ccbed1-e0bc-4c6c-aced-1b24e61f1db8" />
+
+7. The food item will now be available for all users in the baby bites catalog 
+
+<img width="1429" height="711" alt="Screenshot 2025-11-20 at 2 30 40 AM" src="https://github.com/user-attachments/assets/6a0046ea-5bf9-45c6-a62f-bf8cc04339f1" />
+
 
 
 ### How to view daily reports.   
