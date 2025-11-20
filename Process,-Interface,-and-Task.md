@@ -25,6 +25,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 6. Confirm your password by reentering it.
 7. Read and agree to the Privacy Policy.
 8. Click on "Create Account".
+[images to come] 
 
 ### How to login. 
 **Author:** Asia Acosta
@@ -47,7 +48,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 
 ### How to create a baby profile.  
-Diogo 
+**Author:** Diogo 
 
 
 ### How to track a food item (use a food that already exists in catalog).
@@ -68,10 +69,10 @@ To ensure up to date information, please seek out government (e.g., federal, sta
 for up to date recalls and alerts.  
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
-### How to add a new food item (for regular user).  
-Cam  
-### How to add a new food idem (for admin user HINT: USDA Database).  
-Cam  
+### How to add a new food item (for regular users).  
+**Author:** Cam  
+### How to add a new food idem (for admin users HINT: USDA Database).  
+**Author:** Cam  
 
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
