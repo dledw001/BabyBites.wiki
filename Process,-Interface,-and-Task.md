@@ -56,9 +56,10 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.  
 3. If the food item does not exist as an available option, click "Add Food," and follow the steps [here](#How-to-add-a-new-food-item-for-regular-user) to add an item.
-3. Enter the approximate portion size and select the respective unit of measure.
-4. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
-5. To save the entry, click "Save Entry".  
+4. Enter the approximate portion size and select the respective unit of measure.  
+5. If desired, select an emoji that best reflects the child's reaction to the food.  
+6. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
+7. To save the entry, click "Save Entry".  
 ![tracker](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_wiki.png)
 
 #### Additional Notes:
