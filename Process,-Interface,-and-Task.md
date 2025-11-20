@@ -73,7 +73,7 @@ Cam
 ### How to add a new food idem (for admin user HINT: USDA Database).  
 Cam  
 
-### How to view daily report.   
+### How to view daily reports.   
 **Author:** Dan Ledwith  
 1. Click on "Daily Reports" button from dashboard page or navigation bar.  
 2. View Daily Report.  
@@ -83,7 +83,7 @@ Cam
 [images to come]  
 
 ### How to access expert resources.  
-Dominique.  
+**Author:** Dominique Willis
 
 ### How to change your password.   
 **Author:** Dan Ledwith  
