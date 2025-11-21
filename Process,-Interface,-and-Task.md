@@ -74,7 +74,7 @@ for up to date recalls and alerts.
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
 ### How to add a new food item (for regular users).  
-**Author:** Cam 
+**Author:** Cameron Williams 
 
 1.Navigate to and open the BabyBites application.
 
@@ -97,7 +97,7 @@ for up to date recalls and alerts.
 10.You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report. [images to come]
 
 ### How to add a new food item (for admin users HINT: USDA Database).  
-**Author:** Cam  
+**Author:** Cameron Williams 
 
 1.Log into an administrative account on the BabyBites application.
 
