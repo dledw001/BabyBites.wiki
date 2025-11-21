@@ -1,17 +1,3 @@
-Collection of Process, Interface, and Task pages.
-
-
-For Lab 3… these sections and pages need to be identified. The content itself will be added as parts of your team’s Prototype are finalized.
-
-    Example 1: Sample Author Block Markdown
-
-    **Authors:** Thomas J. Kennedy, Janet Brunelle
-
-(note) for anyone curious, you can link to other section on the same page like this:
-```
-[descriptive text](#header)
-```
-
 ### How to create an account. 
 **Author:** Dominique Willis
 1. Navigate to and open the BabyBites application.
