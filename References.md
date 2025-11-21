@@ -1,6 +1,6 @@
 <div style="margin-left: 2em; text-indent: -2em;">
 American Academy of Pediatrics. (n.d.). <i>Infant Food and Feeding</i>. https://www.aap.org/en/patient-care/healthy-active-living-for-families/infant-food-and-feeding/?srsltid=AfmBOoooqF2B8Yv9QLX0-zkfUPiVyOd7sYSXx_IwdNwDXoQY8jWRW96I  
-</div>
+</div>  
 
 **Centers for Disease Control and Prevention. (2024, October 10). Choking hazards. *Infant and 
 Toddler Nutrition*.** https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html  
