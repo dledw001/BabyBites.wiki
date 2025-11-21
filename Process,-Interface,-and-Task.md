@@ -27,6 +27,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 8. Click on "Create Account".
 [images to come] 
 
+
 ### How to login. 
 **Author:** Asia Acosta
 1. Navigate and open the BabyBites application.
@@ -46,9 +47,15 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 3. You should now be successfully logged out of your account and be taken back to the BabyBites start page where you can either exit the application or re-login. 
 
 
-
 ### How to create a baby profile.  
 **Author:** Diogo 
+1. Navigate to the BabyBites dashboard page.
+2. Click on "Baby Profile".
+3. Click on "Create a Baby Profile".
+4. Enter a Name and Date of Birth for the baby whose profile you are creating.
+5. If desired, enter a Profile Photo and/or Known Allergies.
+6. Click on "Save".
+[images to come] 
 
 
 ### How to track a food item (use a food that already exists in catalog).
@@ -109,7 +116,6 @@ for up to date recalls and alerts.
 7. Click “ Add USDA Food” to store the item in the shared catalog[images to come] 
 
 8. The food item will now be available for all users in the baby bites catalog[images to come] 
-
 
 
 ### How to view daily reports.   
