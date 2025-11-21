@@ -78,27 +78,45 @@ for up to date recalls and alerts.
 
 ### How to add a new food item (for regular users).  
 **Author:** Cam 
-1. Navigate to and open BabyBites application 
-2. Ensure you are logged in to your account if not create an account. After, create then select a baby profile
-3. From dashboard navigation click on food tracker[images to come]
-4. Click catalog from food tracker then add a new food item from database or add a custom food item of your choice.
-5. Enter food name if using custom food
-6. Optionally enter nutrition information as well.
-7. Select an appropriate food category from the food categories(e.g., Protein, Vegetables etc.)
-8. Click create food[images to come] 
-9. New item will appear in the food trackers drop down list when adding new entries 
-10. You’ve added new food items from catalog to food tracker and the food will be added to your daily report.[images to come]
- 
-### How to add a new food idem (for admin users HINT: USDA Database).  
+
+1.Navigate to and open the BabyBites application.
+
+2.Ensure you are logged in to your account. If not, create one. After that, create and select a Baby Profile.
+
+3.From the dashboard navigation, click on Food Tracker. [images to come]
+
+4.Click Catalog from the Food Tracker, then add a new food item from the database or add a custom food item of your choice.
+
+5.Enter the food name if you are using a custom food item.
+
+6.Optionally, enter nutrition information as well.
+
+7.Select an appropriate food category (e.g., Protein, Vegetables, etc.).
+
+8.Click Create Food. [images to come]
+
+9.The new item will appear in the Food Tracker’s dropdown list when adding new entries.
+
+10.You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report. [images to come]
+
+### How to add a new food item (for admin users HINT: USDA Database).  
 **Author:** Cam  
-1. Log into an administrative account on the BabyBites application.
-2. Click Admin DB under the resources tab on the navigation bar[images to come] 
-3. Go to usda search bar type the food you want to add
-4. Select correct item from the search results.
-5. Review the auto-filled information pulled from the usda database 
-6. Choose the correct food category for the item 
-7. Click “ Add USDA Food” to store the item in the shared catalog[images to come] 
-8. The food item will now be available for all users in the baby bites catalog[images to come] 
+
+1.Log into an administrative account on the BabyBites application.
+
+2.Click Admin DB under the Resources tab on the navigation bar. [images to come]
+
+3.Go to the USDA Search Bar and type the food you want to add.
+
+4.Select the correct item from the search results.
+
+5.Review the auto-filled information pulled from the USDA database.
+
+6.Choose the correct food category for the item.
+
+7.Click “Add USDA Food” to store the item in the shared Catalog. [images to come]
+
+8.The food item will now be available for all users in the BabyBites Catalog. [images to come]
 
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
