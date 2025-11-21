@@ -17,7 +17,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 ### How to create an account. 
 **Author:** Dominique Willis
-1. Navigate and open the BabyBites application.
+1. Navigate to and open the BabyBites application.
 2. Click the "Create an Account" button on the login page.
 3. Enter your username.
 4. Enter your email.
@@ -30,7 +30,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 ### How to login. 
 **Author:** Asia Acosta
-1. Navigate and open the BabyBites application.
+1. Navigate to and open the BabyBites application.
 2. If you already have an account, continue to the next step. If you do not already have an account, firstly, create an account. Once your account is created, resume following these steps. 
 3. Enter your username.
 4. Enter your password. 
