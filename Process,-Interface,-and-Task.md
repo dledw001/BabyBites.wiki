@@ -125,7 +125,7 @@ for up to date recalls and alerts.
 3. Optionally, change the reporting date.  
 4. Click Update.  
 5. View updated Daily Report.  
-![Daily Reports](wiki/reports_wiki.png)  
+![Daily Reports](https://github.com/dledw001/BabyBites/blob/main/wiki/reports_wiki.png)  
 
 ### How to access expert resources.  
 **Author:** Dominique Willis
@@ -136,6 +136,6 @@ for up to date recalls and alerts.
 2. Click "Change Password" button.  
 3. Populate the form with current password and new password.
 4. Click "Update Password" button.  
-![Change Password](wiki/change_password.png)  
+![Change Password](https://github.com/dledw001/BabyBites/blob/main/wiki/change_password.png)  
 
 
