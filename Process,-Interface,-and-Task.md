@@ -55,7 +55,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 4. Enter a Name and Date of Birth for the baby whose profile you are creating.
 5. If desired, enter a Profile Photo and/or Known Allergies.
 6. Click on "Save".
-[images to come] 
+[images to come]
 
 
 ### How to track a food item (use a food that already exists in catalog).
