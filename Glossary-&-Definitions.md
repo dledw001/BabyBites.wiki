@@ -1,7 +1,3 @@
-Glossary & Definitions page
-
-This is an updated version of the list of terms your team has maintained through CS 410 and CS 411W.
-
 **Baby Profile** - A user-created profile to categorize their children within the application.  
 
 **Daily Report** - A summary of user milestones and pertinent information regarding their child (i.e. food consumption, milestones, allergies).  

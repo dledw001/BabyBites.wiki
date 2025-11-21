@@ -14,9 +14,18 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 ```
 [descriptive text](#header)
 ```
-How to create an account. Dominique.  
 
-
+### How to create an account. 
+**Author:** Dominique Willis
+1. Navigate and open the BabyBites application.
+2. Click the "Create an Account" button on the login page.
+3. Enter your username.
+4. Enter your email.
+5. Create a password.
+6. Confirm your password by reentering it.
+7. Read and agree to the Privacy Policy.
+8. Click on "Create Account".
+[images to come] 
 
 ### How to login. 
 **Author:** Asia Acosta
@@ -38,17 +47,19 @@ How to create an account. Dominique.
 
 
 
-How to create a baby profile. Diogo 
+### How to create a baby profile.  
+**Author:** Diogo 
 
-**Author:** Martin Salisbury
+
 ### How to track a food item (use a food that already exists in catalog).
+**Author:** Martin Salisbury  
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.  
-Note: If the food item does not exist as an available option, follow the steps [here](#How-to-add-a-new-food-item-for-regular-user-Cam), to add an
-         item.
-3. Enter the approximate portion size and select the respective unit of measure.
-4. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
-5. To save the entry, click "Save Entry".  
+3. If the food item does not exist as an available option, click "Add Food," and follow the steps [here](#How-to-add-a-new-food-item-for-regular-users) to add an item.
+4. Enter the approximate portion size and select the respective unit of measure.  
+5. If desired, select an emoji that best reflects the child's reaction to the food.  
+6. If any additional notes need to be made regarding the entry, fill in the appropriate field or leave blank.
+7. To save the entry, click "Save Entry".  
 ![tracker](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_wiki.png)
 
 #### Additional Notes:
@@ -58,10 +69,66 @@ To ensure up to date information, please seek out government (e.g., federal, sta
 for up to date recalls and alerts.  
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
-### How to add a new food item (for regular user). Cam  
-### How to add a new food idem (for admin user HINT: USDA Database). Cam  
-### How to view daily report (select baby profile and date). Dan  
-### How to access expert resources. Dominique.  
-### How to change your password (Dan will do this). Dan.  
+### How to add a new food item (for regular users).  
+**Author:** Cam 
+1. Navigate to and open BabyBites application 
+
+2. Ensure you are logged in to your account if not create an account. After, create then select a baby profile
+
+3. From dashboard navigation click on food tracker[images to come] 
+
+4. Click catalog from food tracker then add a new food item from database or add a custom food item of your choice.
+
+5. Enter food name if using custom food
+
+6. Optionally enter nutrition information as well.
+
+7. Select an appropriate food category from the food categories(e.g., Protein, Vegetables etc.)
+
+8. Click create food[images to come] 
+
+9. New item will appear in the food trackers drop down list when adding new entries 
+
+10. You’ve added new food items from catalog to food tracker and the food will be added to your daily report.[images to come] 
+
+ 
+### How to add a new food idem (for admin users HINT: USDA Database).  
+**Author:** Cam  
+1. Log into a administrative account on the babybites application.
+
+2. Click Admin DB under the resources tab on the navigation bar[images to come] 
+
+3. Go to usda search bar type the food you want to add
+
+4. Select correct item from the search results.
+
+5. Review the auto-filled information pulled from the usda database 
+
+6. Choose the correct food category for the item 
+
+7. Click “ Add USDA Food” to store the item in the shared catalog[images to come] 
+
+8. The food item will now be available for all users in the baby bites catalog[images to come] 
+
+
+
+### How to view daily reports.   
+**Author:** Dan Ledwith  
+1. Click on "Daily Reports" button from dashboard page or navigation bar.  
+2. View Daily Report.  
+3. Optionally, change the reporting date.  
+4. Click Update.  
+5. View updated Daily Report.  
+[images to come]  
+
+### How to access expert resources.  
+**Author:** Dominique Willis
+
+### How to change your password.   
+**Author:** Dan Ledwith  
+1. Click on change password button from navigation bar.  
+2. Populate change password form.  
+3. Click "Update Password"  
+[images to come]  
 
 
