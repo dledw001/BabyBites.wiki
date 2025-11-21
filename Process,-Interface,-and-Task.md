@@ -125,16 +125,17 @@ for up to date recalls and alerts.
 3. Optionally, change the reporting date.  
 4. Click Update.  
 5. View updated Daily Report.  
-[images to come]  
+![Daily Reports](wiki/reports_wiki.png)  
 
 ### How to access expert resources.  
 **Author:** Dominique Willis
 
 ### How to change your password.   
 **Author:** Dan Ledwith  
-1. Click on change password button from navigation bar.  
-2. Populate change password form.  
-3. Click "Update Password"  
-[images to come]  
+1. Click on My Account from navigation bar.
+2. Click "Change Password" button.  
+3. Populate the form with current password and new password.
+4. Click "Update Password" button.  
+![Change Password](wiki/change_password.png)  
 
 
