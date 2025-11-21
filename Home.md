@@ -6,3 +6,6 @@ This page should include a brief introduction of your product (i.e., an abbrevia
 TABLE OF CONTENTS GOES HERE!
 
 This can either be its own page, or a section on the home page.
+1. [Rerferences](https://github.com/dledw001/BabyBites/wiki/References)  
+2. [Glossary & Definitions](https://github.com/dledw001/BabyBites/wiki/Glossary-%26-Definitions)  
+3. [Process, Interface, and Task](https://github.com/dledw001/BabyBites/wiki/Process,-Interface,-and-Task)  
