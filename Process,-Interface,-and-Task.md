@@ -48,7 +48,7 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 
 ### How to create a baby profile.  
-**Author:** Diogo 
+**Author:** Diogo Silva
 1. Navigate to the BabyBites dashboard page.
 2. Click on "Baby Profile".
 3. Click on "Create a Baby Profile".
