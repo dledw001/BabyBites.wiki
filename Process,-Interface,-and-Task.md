@@ -86,11 +86,11 @@ for up to date recalls and alerts.
 
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
-1. Click on "Daily Reports" button from dashboard page or navigation bar.  
-2. View Daily Report.  
+1. Click on "Daily Reports" from the dashboard page or navigation bar.  
+2. View the Daily Report.  
 3. Optionally, change the reporting date.  
 4. Click the "Update" button.  
-5. View updated Daily Report.  
+5. View the updated Daily Report.  
 ![Daily Reports](https://github.com/dledw001/BabyBites/blob/main/wiki/reports_wiki.png)  
 
 ### How to access expert resources.  
