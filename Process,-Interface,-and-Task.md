@@ -41,7 +41,7 @@
 7. Click the "Save" button.
 
 
-### How to track a food item (use a food that already exists in catalog).
+### How to track a food item.
 **Author:** Martin Salisbury  
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.  
@@ -73,7 +73,7 @@ for up to date recalls and alerts.
 9. The new item will appear in the Food Tracker’s dropdown list when adding new entries.
 10. You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report.
 
-### How to add a new food item (for admin users HINT: USDA Database).  
+### How to add a new food item.  
 **Author:** Cameron Williams 
 1. Log into an administrative account on the BabyBites application.
 2. Click Admin DB under the Resources tab on the navigation bar.
