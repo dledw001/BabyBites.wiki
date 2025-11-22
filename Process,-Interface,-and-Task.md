@@ -89,12 +89,15 @@ for up to date recalls and alerts.
 1. Click on "Daily Reports" button from dashboard page or navigation bar.  
 2. View Daily Report.  
 3. Optionally, change the reporting date.  
-4. Click Update.  
+4. Click the "Update" button.  
 5. View updated Daily Report.  
 ![Daily Reports](https://github.com/dledw001/BabyBites/blob/main/wiki/reports_wiki.png)  
 
 ### How to access expert resources.  
 **Author:** Dominique Willis
+1. Navigate to and open the BabyBites application.
+2. Once logged in click on "Resources" from the dashboard or navigation bar.
+3. 
 
 ### How to change your password.   
 **Author:** Dan Ledwith
