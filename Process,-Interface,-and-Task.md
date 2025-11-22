@@ -41,8 +41,8 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 
 ### How to log out.
 **Author:** Asia Acosta. 
-1. Navigate to the BabyBites dashboard page. 
-2. Towards the bottom of the screen, click the "Log Out" button.
+1. While logged into your BabyBites account, locate the "Log Out" button; this is accessible from all parts of the application.  
+2. Once the "Log Out" button has been located, click the "Log Out" button.
 3. You should now be successfully logged out of your account and be taken back to the BabyBites start page where you can either exit the application or re-login. 
 
 
