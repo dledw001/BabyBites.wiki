@@ -8,7 +8,7 @@
 6. Confirm your password by reentering it.
 7. Read and agree to the Privacy Policy and Terms of Service.
 8. Click the "Create Account" button.
-[images to come] 
+
 
 
 ### How to login. 
