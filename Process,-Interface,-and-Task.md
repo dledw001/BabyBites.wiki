@@ -1,35 +1,19 @@
-Collection of Process, Interface, and Task pages.
-
-Instructions and figures must be divided up into sections (and pages) based on functionality (e.g., how to log in, how to add a contact, how to not download more RAM).
-
-Your team has a fair amount of latitude in how the pages or organized or divided. However, this latitude must be combined with careful discussion and planning.
-
-For Lab 3… these sections and pages need to be identified. The content itself will be added as parts of your team’s Prototype are finalized.
-
-    Example 1: Sample Author Block Markdown
-
-    **Authors:** Thomas J. Kennedy, Janet Brunelle
-
-(note) for anyone curious, you can link to other section on the same page like this:
-```
-[descriptive text](#header)
-```
-
 ### How to create an account. 
 **Author:** Dominique Willis
-1. Navigate and open the BabyBites application.
+1. Navigate to and open the BabyBites application.
 2. Click the "Create an Account" button on the login page.
-3. Enter your username.
+3. Create and enter your username.
 4. Enter your email.
-5. Create a password.
+5. Create and enter your password.
 6. Confirm your password by reentering it.
-7. Read and agree to the Privacy Policy.
-8. Click on "Create Account".
-[images to come] 
+7. Read and agree to the Privacy Policy and Terms of Service.
+8. Click the "Create Account" button.
+
+
 
 ### How to login. 
 **Author:** Asia Acosta
-1. Navigate and open the BabyBites application.
+1. Navigate to and open the BabyBites application.
 2. If you already have an account, continue to the next step. If you do not already have an account, firstly, create an account. Once your account is created, resume following these steps. 
 3. Enter your username.
 4. Enter your password. 
@@ -46,12 +30,18 @@ For Lab 3… these sections and pages need to be identified. The content itself 
 3. You should now be successfully logged out of your account and be taken back to the BabyBites start page where you can either exit the application or re-login. 
 
 
-
 ### How to create a baby profile.  
-**Author:** Diogo 
+**Author:** Diogo Silva
+1. Navigate to and open the BabyBites application.
+2. Once logged in click on "Baby Profile" from the dashboard or navigation bar.
+3. Click the "Create a Baby Profile" button.
+4. Enter the Name and Date of Birth of the child whose profile you are creating.
+5. If desired, upload a Profile Photo.
+6. Enter Known Allergies if any.
+7. Click the "Save" button.
 
 
-### How to track a food item (use a food that already exists in catalog).
+### How to track a food item.
 **Author:** Martin Salisbury  
 1. Verify a baby profile is selected.
 2. Select the desired food from the dropdown for the current entry.  
@@ -70,65 +60,52 @@ for up to date recalls and alerts.
 ![tracker allergy alert](https://github.com/dledw001/BabyBites/blob/main/wiki/tracker_allergy_wiki.png)
 
 ### How to add a new food item (for regular users).  
-**Author:** Cam 
-1. Navigate to and open BabyBites application 
+**Author:** Cameron Williams 
 
-2. Ensure you are logged in to your account if not create an account. After, create then select a baby profile
+1. Navigate to and open the BabyBites application.
+2. Ensure you are logged in to your account. If not, create one. After that, create and select a Baby Profile.
+3. From the dashboard navigation, click on Food Tracker.
+4. Click Catalog from the Food Tracker, then add a new food item from the database or add a custom food item of your choice.
+5. Enter the food name if you are using a custom food item.
+6. Optionally, enter nutrition information as well.
+7. Select an appropriate food category (e.g., Protein, Vegetables, etc.).
+8. Click Create Food.
+9. The new item will appear in the Food Tracker’s dropdown list when adding new entries.
+10. You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report.
 
-3. From dashboard navigation click on food tracker[images to come] 
-
-4. Click catalog from food tracker then add a new food item from database or add a custom food item of your choice.
-
-5. Enter food name if using custom food
-
-6. Optionally enter nutrition information as well.
-
-7. Select an appropriate food category from the food categories(e.g., Protein, Vegetables etc.)
-
-8. Click create food[images to come] 
-
-9. New item will appear in the food trackers drop down list when adding new entries 
-
-10. You’ve added new food items from catalog to food tracker and the food will be added to your daily report.[images to come] 
-
- 
-### How to add a new food idem (for admin users HINT: USDA Database).  
-**Author:** Cam  
-1. Log into a administrative account on the babybites application.
-
-2. Click Admin DB under the resources tab on the navigation bar[images to come] 
-
-3. Go to usda search bar type the food you want to add
-
-4. Select correct item from the search results.
-
-5. Review the auto-filled information pulled from the usda database 
-
-6. Choose the correct food category for the item 
-
-7. Click “ Add USDA Food” to store the item in the shared catalog[images to come] 
-
-8. The food item will now be available for all users in the baby bites catalog[images to come] 
-
-
+### How to add a new food item.  
+**Author:** Cameron Williams 
+1. Log into an administrative account on the BabyBites application.
+2. Click Admin DB under the Resources tab on the navigation bar.
+3. Go to the USDA Search Bar and type the food you want to add.
+4. Select the correct item from the search results.
+5. Review the auto-filled information pulled from the USDA database.
+6. Choose the correct food category for the item.
+7. Click “Add USDA Food” to store the item in the shared Catalog.
+8. The food item will now be available for all users in the BabyBites Catalog.
 
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
-1. Click on "Daily Reports" button from dashboard page or navigation bar.  
-2. View Daily Report.  
+1. Click on "Daily Reports" from the dashboard page or navigation bar.  
+2. View the Daily Report.  
 3. Optionally, change the reporting date.  
-4. Click Update.  
-5. View updated Daily Report.  
-[images to come]  
+4. Click the "Update" button.  
+5. View the updated Daily Report.  
+![Daily Reports](https://github.com/dledw001/BabyBites/blob/main/wiki/reports_wiki.png)  
 
 ### How to access expert resources.  
 **Author:** Dominique Willis
+1. Navigate to and open the BabyBites application.
+2. Once logged in click on "Resources" from the dashboard or navigation bar.
+3. Click on any of the available links you wish to access.
 
 ### How to change your password.   
-**Author:** Dan Ledwith  
-1. Click on change password button from navigation bar.  
-2. Populate change password form.  
-3. Click "Update Password"  
-[images to come]  
+**Author:** Dan Ledwith
+1. Navigate to and open the BabyBites application.
+2. Once logged in click on "My Account" from the navigation bar.
+3. Click the "Change Password" button.  
+4. Populate the form with current password and new password.
+5. Click the "Update Password" button.  
+![Change Password](https://github.com/dledw001/BabyBites/blob/main/wiki/change_password.png)  
 
 
