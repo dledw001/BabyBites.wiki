@@ -37,7 +37,7 @@
 3. Click the "Create a Baby Profile" button.
 4. Enter the Name and Date of Birth of the child whose profile you are creating.
 5. If desired, upload a Profile Photo.
-6. and/or Known Allergies.
+6. Enter Known Allergies if any.
 7. Click the "Save" button.
 
 
