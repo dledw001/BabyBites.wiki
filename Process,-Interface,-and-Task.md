@@ -97,11 +97,12 @@ for up to date recalls and alerts.
 **Author:** Dominique Willis
 
 ### How to change your password.   
-**Author:** Dan Ledwith  
-1. Click on My Account from navigation bar.
-2. Click "Change Password" button.  
-3. Populate the form with current password and new password.
-4. Click "Update Password" button.  
+**Author:** Dan Ledwith
+1. Navigate to and open the BabyBites application.
+2. Once logged in click on "My Account" from the navigation bar.
+3. Click the "Change Password" button.  
+4. Populate the form with current password and new password.
+5. Click the "Update Password" button.  
 ![Change Password](https://github.com/dledw001/BabyBites/blob/main/wiki/change_password.png)  
 
 
