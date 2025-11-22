@@ -35,9 +35,10 @@
 1. Navigate to and open the BabyBites application.
 2. Once logged in click on "Baby Profile" from the dashboard or navigation bar.
 3. Click the "Create a Baby Profile" button.
-4. Enter a Name and Date of Birth for the baby whose profile you are creating.
-5. If desired, enter a Profile Photo and/or Known Allergies.
-6. Click on "Save".
+4. Enter the Name and Date of Birth of the child whose profile you are creating.
+5. If desired, upload a Profile Photo.
+6. and/or Known Allergies.
+7. Click the "Save" button.
 
 
 ### How to track a food item (use a food that already exists in catalog).
