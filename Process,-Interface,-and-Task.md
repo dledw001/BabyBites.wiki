@@ -97,7 +97,7 @@ for up to date recalls and alerts.
 **Author:** Dominique Willis
 1. Navigate to and open the BabyBites application.
 2. Once logged in click on "Resources" from the dashboard or navigation bar.
-3. 
+3. Click on any of the available links you wish to access.
 
 ### How to change your password.   
 **Author:** Dan Ledwith
