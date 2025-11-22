@@ -76,30 +76,22 @@ for up to date recalls and alerts.
 
 7.Select an appropriate food category (e.g., Protein, Vegetables, etc.).
 
-8.Click Create Food. [images to come]
+8.Click Create Food.
 
 9.The new item will appear in the Food Tracker’s dropdown list when adding new entries.
 
-10.You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report. [images to come]
+10.You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report.
 
 ### How to add a new food item (for admin users HINT: USDA Database).  
 **Author:** Cameron Williams 
-
 1.Log into an administrative account on the BabyBites application.
-
-2.Click Admin DB under the Resources tab on the navigation bar. [images to come]
-
+2.Click Admin DB under the Resources tab on the navigation bar.
 3.Go to the USDA Search Bar and type the food you want to add.
-
 4.Select the correct item from the search results.
-
 5.Review the auto-filled information pulled from the USDA database.
-
 6.Choose the correct food category for the item.
-
-7.Click “Add USDA Food” to store the item in the shared Catalog. [images to come]
-
-8.The food item will now be available for all users in the BabyBites Catalog. [images to come]
+7.Click “Add USDA Food” to store the item in the shared Catalog.
+8.The food item will now be available for all users in the BabyBites Catalog.
 
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
