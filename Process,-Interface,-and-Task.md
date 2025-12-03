@@ -39,7 +39,7 @@
 5. If desired, upload a Profile Photo.
 6. Enter Known Allergies if any.
 7. Click the "Save" button.
-
+![Baby Profile](https://github.com/dledw001/BabyBites/blob/main/wiki/create_babyprofile.png)  
 
 ### How to track a food item.
 **Author:** Martin Salisbury  
