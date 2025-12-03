@@ -98,6 +98,8 @@ for up to date recalls and alerts.
 
 8. The food item will now be available for all users in the BabyBites Catalog.
 
+![adding food to tracker]https://github.com/dledw001/BabyBites/blob/main/wiki/admin_databas.png
+
 ### How to view daily reports.   
 **Author:** Dan Ledwith  
 1. Click on "Daily Reports" from the dashboard page or navigation bar.  
