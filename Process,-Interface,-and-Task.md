@@ -73,6 +73,9 @@ for up to date recalls and alerts.
 6. Optionally, enter nutrition information as well.
 7. Select an appropriate food category (e.g., Protein, Vegetables, etc.).
 8. Click Create Food.
+
+![adding food to catalog]https://github.com/dledw001/BabyBites/blob/main/wiki/add_food_to_catalog.png
+
 9. The new item will appear in the Food Tracker’s dropdown list when adding new entries.
 10. You’ve added a new food item from the Catalog to the Food Tracker, and the food will be added to your Daily Report.
 
