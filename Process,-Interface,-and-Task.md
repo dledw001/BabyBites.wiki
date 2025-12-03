@@ -66,7 +66,9 @@ for up to date recalls and alerts.
 2. Ensure you are logged in to your account. If not, create one. After that, create and select a Baby Profile.
 3. From the dashboard navigation, click on Food Tracker.
 4. Click Catalog from the Food Tracker which is the green add food button, then add a new food item from the database or add a custom food item of your choice.
-(https://github.com/dledw001/BabyBites/blob/main/wiki/FoodTrackertoCatalog.png)
+
+![catalog](https://github.com/dledw001/BabyBites/blob/main/wiki/FoodTrackertoCatalog.png)
+
 5. Enter the food name if you are using a custom food item.
 6. Optionally, enter nutrition information as well.
 7. Select an appropriate food category (e.g., Protein, Vegetables, etc.).
