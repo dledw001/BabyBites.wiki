@@ -86,10 +86,16 @@ for up to date recalls and alerts.
 1. Log into an administrative account on the BabyBites application.
 2. Click Admin DB under the Resources tab on the navigation bar.
 3. Go to the USDA Search Bar and type the food you want to add.
+
+![entering admin database](https://github.com/dledw001/BabyBites/blob/main/wiki/admin_database.png)
+
 4. Select the correct item from the search results.
 5. Review the auto-filled information pulled from the USDA database.
 6. Choose the correct food category for the item.
-7. Click “Add USDA Food” to store the item in the shared Catalog.
+7. Click “Add to Catalog” to store the item in the shared Catalog.
+
+![add to catalog](https://github.com/dledw001/BabyBites/blob/main/wiki/adminselectingfood.png)
+
 8. The food item will now be available for all users in the BabyBites Catalog.
 
 ### How to view daily reports.   
