@@ -98,6 +98,7 @@ for up to date recalls and alerts.
 1. Navigate to and open the BabyBites application.
 2. Once logged in click on "Resources" from the dashboard or navigation bar.
 3. Click on any of the available links you wish to access.
+![resources](https://github.com/dledw001/BabyBites/blob/main/wiki/resources.drawio.png)
 
 ### How to change your password.   
 **Author:** Dan Ledwith
